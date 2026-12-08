@@ -132,12 +132,12 @@ database that initialises itself on first run.
 <!-- REPOS:START -->
 | Repository | About | Language |
 | :-- | :-- | :-- |
+| [indicparse](https://github.com/WHITEJACK5/indicparse) |  | Python |
 | [project-a](https://github.com/WHITEJACK5/project-a) |  | Python |
 | [rag-basics](https://github.com/WHITEJACK5/rag-basics) |  | Jupyter Notebook |
 | [RegRAG](https://github.com/WHITEJACK5/RegRAG) | Citation-grounded RAG over RBI retail-lending regulation and a synthetic policy. Code validates every quote; the evaluation reports a measured attribution-vs-entailment gap and an honest failing gate. | Python |
 | [loan-default-risk](https://github.com/WHITEJACK5/loan-default-risk) | Loan default risk API — LightGBM isotonic PD on 1.34M LendingClub (temporal), PR-AUC 0.413 Brier 0.155 profit +$7.4M thr 0.05 SHAP FastAPI Docker MLflow. Live Gradio Demo. | Python |
 | [white-collars](https://github.com/WHITEJACK5/white-collars) |  | JavaScript |
-| [DYNAMIC-QR](https://github.com/WHITEJACK5/DYNAMIC-QR) |  | Python |
 <!-- REPOS:END -->
 
 ---
