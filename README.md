@@ -132,7 +132,7 @@ database that initialises itself on first run.
 <!-- REPOS:START -->
 | Repository | About | Language |
 | :-- | :-- | :-- |
-| [cold-chain_logistics_AI](https://github.com/WHITEJACK5/cold-chain_logistics_AI) |  | Python |
+| [cold-chain_logistics_AI](https://github.com/WHITEJACK5/cold-chain_logistics_AI) | FDE Command Center: an AI dispatch console for cold-chain fleet ops. Ask about shipment temperatures, live corridor weather, and SOP compliance; the LangGraph agent uses governed tools, returns a cited report, shows every tool call, and logs every step to an append-only audit table. Streamlit + Ollama. | Python |
 | [indicparse](https://github.com/WHITEJACK5/indicparse) |  | Python |
 | [project-a](https://github.com/WHITEJACK5/project-a) |  | Python |
 | [rag-basics](https://github.com/WHITEJACK5/rag-basics) |  | Jupyter Notebook |
